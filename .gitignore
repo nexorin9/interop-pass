@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Data and logs
+data/
+logs/
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Cache directories
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.pyc
+*.pyo
+
+# Round metadata (should stay in parent directory)
+score.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
